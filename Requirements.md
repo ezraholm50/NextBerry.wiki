@@ -7,7 +7,7 @@
 
 **Recommended req.**
 
-* 8+ GB HC class 1 Micro SDCard 
+* 8+ GB Micro SDCard http://www.bestcovery.com/best-sd-card-for-speed
 * Powered usb hub that doesn't send current back to the RaspberryPI.
 * SSD, capacity to your needs. (connect via powered usb hub) 
 * 2A 5V power supply for RaspberryPI2, 2.5A 5V for RaspberryPI3 
