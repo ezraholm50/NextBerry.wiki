@@ -1,5 +1,3 @@
-# Write image to SDCard on Windows
-
 * Insert the SD card into your SD card reader and check which drive letter was assigned. You can easily see the drive letter, such as `G:`, by looking in the left column of Windows Explorer. You can use the SD card slot if you have one, or a cheap SD adapter in a USB port.
 * Download the Win32DiskImager utility from the [Sourceforge Project](http://sourceforge.net/projects/win32diskimager/) page as a zip file; you can run this from a USB drive.
 * Extract the executable from the zip file and run the `Win32DiskImager` utility; you may need to run this as administrator. Right-click on the file, and select Run as administrator.
