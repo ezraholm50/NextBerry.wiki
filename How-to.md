@@ -1,7 +1,7 @@
 # How to: 
 If you want to access NextBerry outside your home network, please use [this](https://www.techandme.se/open-port-80-443/) guide first to open your port 443. (This is needed to successfully install Letsencrypt)
 
-1. Download the image: [NextBerry](https://cloud.waaromzomoeilijk.nl/index.php/)
+1. Download the image: [NextBerry](https://cloud.waaromzomoeilijk.nl/index.php/s/9PoKkCoyEEQzXrk)
 
  1.1 Unpacking, [click here](https://github.com/ezraholm50/NextBerry/wiki/How-to-extract-the-image)!
 
