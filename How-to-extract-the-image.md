@@ -5,7 +5,7 @@ Open terminal, enter the following commands:
 
 `sudo apt-get install p7zip-full`
 
-`7za x RPI2_ownCloud_techandme.se_UbuntuCore15.10_NOT_overclocked.img.7z`
+`7za x NextBerry.img.7z`
 
 On linux you can also use your archive manager to unpack (GUI)
 
