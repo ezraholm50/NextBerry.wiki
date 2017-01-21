@@ -11,3 +11,5 @@ On linux you can also use your archive manager to unpack (GUI)
 
 #Unpacking the image on windows:
 Download [Winrar](http://www.rarlab.com/download.htm), double click the archive and extract it.
+
+http://www.e7z.org/open-xz-txz.htm
