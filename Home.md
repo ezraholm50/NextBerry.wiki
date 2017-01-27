@@ -12,7 +12,7 @@
 [Image link](https://cloud.techandme.se/s/uMwUovc0iPn9DcA)
 
 ## Documentation
-[How to](https://github.com/ezraholm50/NextBerry/How-to)
+[How to](https://github.com/ezraholm50/NextBerry/wiki/How-to)
 
 ## Machine configuration
 Please check the configuration here: https://www.techandme.se/machine-setup-nextcloud/
