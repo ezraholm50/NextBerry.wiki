@@ -8,7 +8,7 @@ Added:
 * Landscape-common
 * Wifi setup script + revert back to wired settings
 
-Next release
+> Next release V1.2 scheduled for 1st of March 
 > # V1.2
 > Added:
 > * Unattended updates
