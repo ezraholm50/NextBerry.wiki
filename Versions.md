@@ -11,3 +11,8 @@ Added:
 # V1.2
 Added:
 * Unattended updates
+
+Fixed:
+* https://github.com/ezraholm50/NextBerry/issues/18
+* https://github.com/ezraholm50/NextBerry/issues/15
+* https://github.com/ezraholm50/NextBerry/issues/17
