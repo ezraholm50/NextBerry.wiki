@@ -6,7 +6,7 @@ Added:
 * Glances system monitor
 * Ncdu
 * Landscape-common
-* Wifi setup script + revert back to wired settings
+* Wifi setup script + option to revert back to wired settings
 
 > # V1.2
 > Next release V1.2 scheduled for 1st of March 
