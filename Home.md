@@ -7,7 +7,6 @@
 * [Ezra Holm](https://github.com/ezraholm50) @ [Tech and Me](https://www.techandme.se)
 * You? :)
 
-
 ## Image
 [Image link](https://cloud.waaromzomoeilijk.nl/s/dxFxgOqs6crjQYe)
 
