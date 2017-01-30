@@ -9,7 +9,7 @@
 
 
 ## Image
-[Image link](https://cloud.techandme.se/s/uMwUovc0iPn9DcA)
+[Image link](https://cloud.waaromzomoeilijk.nl/s/dxFxgOqs6crjQYe)
 
 ## Documentation
 [How to](https://github.com/ezraholm50/NextBerry/wiki/How-to)
