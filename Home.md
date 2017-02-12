@@ -29,7 +29,7 @@ Note: this build does not inlude Webmin.
 ## First look
 ![alt tag](https://raw.githubusercontent.com/nextcloud/screenshots/master/vm/first-look.jpg)
 
-## Login screen
+## Console/SSH login screen
 ![alt tag](https://raw.githubusercontent.com/techandme/NextBerry/master/nextberry-login-screen1.jpeg)
 
 ## FAQ
